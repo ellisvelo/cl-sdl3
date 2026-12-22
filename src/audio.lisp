@@ -2,8 +2,8 @@
 
 ;; A start to the SDL3 audio interface.
 
-(defconstant +audio-device-default-playback+ sdl3-ffi:+sdl-audio-device-default-playback+)
-(defconstant +audio-device-default-recording+ sdl3-ffi:+sdl-audio-device-default-recording+)
+(defconstant +audio-device-default-playback+ (ldb (byte 32 0) sdl3-ffi:+sdl-audio-device-default-playback+))
+(defconstant +audio-device-default-recording+ (ldb (byte 32 0) sdl3-ffi:+sdl-audio-device-default-recording+))
 
 ;; These are #defines, but really should have been enums....
 
